@@ -1,16 +1,69 @@
-# React + Vite
+# 🛒 Shopify - React E-Commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive e-commerce web application built using **React.js** and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+This project demonstrates a complete shopping experience where users can browse products, add items to their cart, remove products, and calculate the total bill dynamically.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The main focus of this project is implementing real-world e-commerce functionality with clean React component architecture and state management.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+### 🛍️ Product Management
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Fetch and display products dynamically
+- Responsive product cards
+- Product image, title, and price display
+- Modern glassmorphism UI design
+
+
+### 🛒 Cart Functionality
+
+- Add products to cart
+- View all added products in cart page
+- Remove products from cart
+- Dynamic cart updates
+- Empty cart handling
+- Automatic total price calculation
+
+
+### 💰 Billing System
+
+- Calculates total amount of all cart items
+- Displays final bill separately
+- Real-time price updates
+
+
+### 🎨 UI / UX
+
+- Modern dark theme
+- Glassmorphism design
+- Responsive layout
+- Smooth hover animations
+- Clean navigation experience
+
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS
+- React Router DOM
+- Lucide React Icons
+
+
+## Tools
+
+- Vite
+- VS Code
+- Git & GitHub
+
+
+---
+
+# 📂 Project Structure
